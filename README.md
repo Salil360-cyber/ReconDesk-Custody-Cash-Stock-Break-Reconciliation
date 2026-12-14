@@ -12,6 +12,8 @@ action, and produces an **Excel control report with a sign-off sheet**.
 
 All data is **synthetic**. Account names and ISINs are invented.
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## How it works
 
 ```mermaid
